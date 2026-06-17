@@ -1,0 +1,26 @@
+{
+  "server": {
+    "port": 8200,
+    "sync_interval_sec": 60,
+    "max_attachment_size_mb": 10,
+    "data_dir": "data",
+    "sender_worker_count": 4
+  },
+  "accounts": {
+    "example_gmail": {
+      "id": "example_gmail",
+      "name": "示例 Gmail 账号",
+      "smtp_host": "smtp.gmail.com",
+      "smtp_port": 587,
+      "imap_host": "imap.gmail.com",
+      "imap_port": 993,
+      "username": "your-address@gmail.com",
+      "smtp_password_env": "SMTP_PASSWORD_example_gmail",
+      "imap_password_env": "IMAP_PASSWORD_example_gmail",
+      "smtp_tls": "starttls",
+      "imap_tls": "ssl",
+      "enabled": false,
+      "smtp_auth_mech": "plain"
+    }
+  }
+}
